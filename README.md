@@ -1,6 +1,6 @@
 <!-- GitHub Profile README: Aryan Yadav | https://github.com/uiaryanyadav1109-dev -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1120,48:0F4C5C,100:14B8A6&text=ARYAN%20YADAV&fontColor=F8FAFC&fontSize=48&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%2FML%20%7C%20FULL-STACK%20DEVELOPMENT&descAlignY=59&descSize=14&animation=fadeIn" alt="Aryan Yadav profile header"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1120,48:0F4C5C,100:14B8A6&text=ARYAN%20YADAV&fontColor=F8FAFC&fontSize=48&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%2FML%20%7C%20FULL-STACK%20DEVELOPMENT&descAlignY=59&descSize=14&animation=twinkling" alt="Aryan Yadav profile header"/>
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=850&height=45&lines=Building+Practical+Software+Products;Exploring+Generative+AI+%26+RAG;Engineering+Full-Stack+Applications;Working+with+Data+%26+Infrastructure;Learning+Deeply.+Building+Consistently." alt="Animated engineering introduction"/>
@@ -23,7 +23,11 @@
   <img src="https://img.shields.io/github/stars/uiaryanyadav1109-dev?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=14B8A6&label=STARS" alt="GitHub stars"/>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<p align="center">
+  <img src="assets/marquee.svg" width="100%" alt="Scrolling list of technologies"/>
+</p>
 
 ## 01. About Me
 
@@ -42,7 +46,7 @@ I approach development as more than writing code. I care about understanding the
 
 `Internships` · `Hackathons` · `Open-Source Collaboration` · `AI/ML Projects` · `Full-Stack Development`
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 02. Tech Stack
 
@@ -83,7 +87,7 @@ I approach development as more than writing code. I care about understanding the
   <img src="https://img.shields.io/badge/MACHINE_LEARNING-FOUNDATIONS-0F766E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Machine learning foundations"/>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 03. AI / ML and Engineering Skills
 
@@ -97,7 +101,7 @@ I approach development as more than writing code. I care about understanding the
 | Cybersecurity | Learning | Fundamentals |
 | Hardware and IoT | Learning | Prototyping |
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 04. Featured Projects
 
@@ -246,7 +250,7 @@ An AI-assisted project combining document extraction, statutory valuation workfl
   <a href="https://github.com/uiaryanyadav1109-dev?tab=repositories"><strong>Explore all repositories →</strong></a>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 05. Experience
 
@@ -269,7 +273,7 @@ An AI-assisted project combining document extraction, statutory valuation workfl
   <img src="https://img.shields.io/badge/Git%20%26%20GitHub-134E4A?style=flat-square" alt="Git %26 GitHub"/>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 06. Hackathons and Milestones
 
@@ -285,7 +289,7 @@ An AI-assisted project combining document extraction, statutory valuation workfl
 
 **Upcoming:** HackerRank Orchestrate, December Edition: 24-hour hackathon on 12 December 2026.
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 07. Certifications and Learning Tracks
 
@@ -300,7 +304,7 @@ Learning tracks are not presented as completed certifications.
 | Google TPU learning track | AI computing |
 | Campus to Higher Studies / Campus to Corporate | Career development |
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 08. Coding Profiles
 
@@ -309,7 +313,7 @@ Learning tracks are not presented as completed certifications.
   <a href="https://github.com/uiaryanyadav1109-dev?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-EXPLORE%20REPOSITORIES-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"/></a>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 09. GitHub Analytics
 
@@ -321,7 +325,7 @@ Learning tracks are not presented as completed certifications.
   <img width="76%" src="https://streak-stats.demolab.com/?user=uiaryanyadav1109-dev&hide_border=true&background=0B1120&ring=14B8A6&fire=5EEAD4&currStreakLabel=5EEAD4&currStreakNum=F8FAFC&sideLabels=E2E8F0&sideNums=F8FAFC&dates=94A3B8" alt="Contribution streak"/>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 10. GitHub Trophies
 
@@ -329,7 +333,7 @@ Learning tracks are not presented as completed certifications.
   <img src="https://github-profile-trophy.vercel.app/?username=uiaryanyadav1109-dev&theme=onedark&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=4" alt="GitHub trophies"/>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 11. Contribution Activity
 
@@ -337,7 +341,7 @@ Learning tracks are not presented as completed certifications.
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=uiaryanyadav1109-dev&bg_color=0B1120&color=E2E8F0&line=14B8A6&point=5EEAD4&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 12. Contribution Snake
 
@@ -349,9 +353,13 @@ Learning tracks are not presented as completed certifications.
   </picture>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 13. Current Focus
+
+<p align="center">
+  <img src="assets/building.svg" width="100%" alt="Now building: CampusFixIt, FocusFlow and GreenOps"/>
+</p>
 
 ```yaml
 profile:
@@ -379,7 +387,7 @@ interested_in:
   - "Open-source collaboration"
 ```
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 14. Connect
 
@@ -393,10 +401,10 @@ interested_in:
   Open to conversations and collaborations around AI/ML, Generative AI, full-stack engineering, infrastructure, developer tools and hackathons.
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <p align="center">
-  <strong>IDEA → BUILD → TEST → LEARN → IMPROVE</strong><br/>
+  <img src="assets/pipeline.svg" width="100%" alt="Idea, build, test, learn, improve"/><br/>
   <sub>Building useful things, one iteration at a time.</sub>
 </p>
 <p align="center">
