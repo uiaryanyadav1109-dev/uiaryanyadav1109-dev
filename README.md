@@ -1,26 +1,26 @@
 <!-- GitHub Profile README: Aryan Yadav | https://github.com/uiaryanyadav1109-dev -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111014,48:54266F,100:9B5DE5&text=ARYAN%20YADAV&fontColor=F8F7FA&fontSize=48&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%2FML%20%7C%20FULL-STACK%20DEVELOPMENT&descAlignY=59&descSize=14&animation=fadeIn" alt="Aryan Yadav profile header"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1120,48:0F4C5C,100:14B8A6&text=ARYAN%20YADAV&fontColor=F8FAFC&fontSize=48&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%2FML%20%7C%20FULL-STACK%20DEVELOPMENT&descAlignY=59&descSize=14&animation=fadeIn" alt="Aryan Yadav profile header"/>
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=CBA6F7&center=true&vCenter=true&width=850&height=45&lines=Building+Practical+Software+Products;Exploring+Generative+AI+%26+RAG;Engineering+Full-Stack+Applications;Working+with+Data+%26+Infrastructure;Learning+Deeply.+Building+Consistently." alt="Animated engineering introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=850&height=45&lines=Building+Practical+Software+Products;Exploring+Generative+AI+%26+RAG;Engineering+Full-Stack+Applications;Working+with+Data+%26+Infrastructure;Learning+Deeply.+Building+Consistently." alt="Animated engineering introduction"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/B.TECH-COMPUTER%20SCIENCE%20%26%20TECHNOLOGY-593477?style=for-the-badge&logo=academia&logoColor=white" alt="B.Tech Computer Science and Technology"/>
-  <img src="https://img.shields.io/badge/JIS-COLLEGE%20OF%20ENGINEERING-352044?style=for-the-badge&logo=bookstack&logoColor=white" alt="JIS College of Engineering"/>
-  <img src="https://img.shields.io/badge/BASED%20IN-INDIA-76518F?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in India"/>
+  <img src="https://img.shields.io/badge/B.TECH-COMPUTER%20SCIENCE%20%26%20TECHNOLOGY-0F766E?style=for-the-badge&logo=academia&logoColor=white" alt="B.Tech Computer Science and Technology"/>
+  <img src="https://img.shields.io/badge/JIS-COLLEGE%20OF%20ENGINEERING-134E4A?style=for-the-badge&logo=bookstack&logoColor=white" alt="JIS College of Engineering"/>
+  <img src="https://img.shields.io/badge/BASED%20IN-INDIA-0E7490?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in India"/>
 </p>
 <p align="center">
-  <a href="https://codebyaryan.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-76518F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/aryan-yadav-dev01/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-593477?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/uiaryanyadav1109-dev"><img src="https://img.shields.io/badge/GITHUB-VIEW%20PROFILE-242127?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://leetcode.com/u/aryanyadav_11/"><img src="https://img.shields.io/badge/LEETCODE-PRACTICE-76518F?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
-  <a href="mailto:uiaryanyadav1109@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-593477?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://codebyaryan.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/aryan-yadav-dev01/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/uiaryanyadav1109-dev"><img src="https://img.shields.io/badge/GITHUB-VIEW%20PROFILE-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://leetcode.com/u/aryanyadav_11/"><img src="https://img.shields.io/badge/LEETCODE-PRACTICE-0E7490?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+  <a href="mailto:uiaryanyadav1109@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=uiaryanyadav1109-dev&style=flat-square&color=76518F&label=PROFILE+VIEWS" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/uiaryanyadav1109-dev?style=flat-square&color=76518F&label=FOLLOWERS" alt="GitHub followers"/>
-  <img src="https://img.shields.io/github/stars/uiaryanyadav1109-dev?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=9B5DE5&label=STARS" alt="GitHub stars"/>
+  <img src="https://komarev.com/ghpvc/?username=uiaryanyadav1109-dev&style=flat-square&color=0E7490&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/uiaryanyadav1109-dev?style=flat-square&color=0E7490&label=FOLLOWERS" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/uiaryanyadav1109-dev?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=14B8A6&label=STARS" alt="GitHub stars"/>
 </p>
 
 ---
@@ -78,9 +78,9 @@ I approach development as more than writing code. I care about understanding the
   <strong>AI, Data and Computing</strong>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/GENERATIVE_AI-LLMs_%26_RAG-593477?style=flat-square&logo=googlegemini&logoColor=white" alt="Generative AI, LLMs and RAG"/>
-  <img src="https://img.shields.io/badge/DATA_PROCESSING-PANDAS_%26_NUMPY-76518F?style=flat-square&logo=pandas&logoColor=white" alt="Pandas and NumPy"/>
-  <img src="https://img.shields.io/badge/MACHINE_LEARNING-FOUNDATIONS-593477?style=flat-square&logo=scikitlearn&logoColor=white" alt="Machine learning foundations"/>
+  <img src="https://img.shields.io/badge/GENERATIVE_AI-LLMs_%26_RAG-0F766E?style=flat-square&logo=googlegemini&logoColor=white" alt="Generative AI, LLMs and RAG"/>
+  <img src="https://img.shields.io/badge/DATA_PROCESSING-PANDAS_%26_NUMPY-0E7490?style=flat-square&logo=pandas&logoColor=white" alt="Pandas and NumPy"/>
+  <img src="https://img.shields.io/badge/MACHINE_LEARNING-FOUNDATIONS-0F766E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Machine learning foundations"/>
 </p>
 
 ---
@@ -261,12 +261,12 @@ An AI-assisted project combining document extraction, statutory valuation workfl
 **Skills and Tools**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-593477?style=flat-square" alt="Python"/>
-  <img src="https://img.shields.io/badge/TypeScript-76518F?style=flat-square" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/React-593477?style=flat-square" alt="React"/>
-  <img src="https://img.shields.io/badge/FastAPI-76518F?style=flat-square" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-593477?style=flat-square" alt="REST APIs"/>
-  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-352044?style=flat-square" alt="Git %26 GitHub"/>
+  <img src="https://img.shields.io/badge/Python-0F766E?style=flat-square" alt="Python"/>
+  <img src="https://img.shields.io/badge/TypeScript-0E7490?style=flat-square" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/React-0F766E?style=flat-square" alt="React"/>
+  <img src="https://img.shields.io/badge/FastAPI-0E7490?style=flat-square" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-0F766E?style=flat-square" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-134E4A?style=flat-square" alt="Git %26 GitHub"/>
 </p>
 
 ---
@@ -305,8 +305,8 @@ Learning tracks are not presented as completed certifications.
 ## 08. Coding Profiles
 
 <p align="center">
-  <a href="https://leetcode.com/u/aryanyadav_11/"><img src="https://img.shields.io/badge/LEETCODE-VIEW%20PROFILE-76518F?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode profile"/></a>
-  <a href="https://github.com/uiaryanyadav1109-dev?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-EXPLORE%20REPOSITORIES-593477?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"/></a>
+  <a href="https://leetcode.com/u/aryanyadav_11/"><img src="https://img.shields.io/badge/LEETCODE-VIEW%20PROFILE-0E7490?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode profile"/></a>
+  <a href="https://github.com/uiaryanyadav1109-dev?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-EXPLORE%20REPOSITORIES-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"/></a>
 </p>
 
 ---
@@ -314,11 +314,11 @@ Learning tracks are not presented as completed certifications.
 ## 09. GitHub Analytics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=uiaryanyadav1109-dev&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D0B10&title_color=CBA6F7&icon_color=A66BD6&text_color=E7E1EC" alt="GitHub statistics"/>
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uiaryanyadav1109-dev&layout=compact&langs_count=7&hide_border=true&bg_color=0D0B10&title_color=CBA6F7&text_color=E7E1EC" alt="Most used languages"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=uiaryanyadav1109-dev&show_icons=true&hide_border=true&rank_icon=github&bg_color=0B1120&title_color=5EEAD4&icon_color=2DD4BF&text_color=E2E8F0" alt="GitHub statistics"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uiaryanyadav1109-dev&layout=compact&langs_count=7&hide_border=true&bg_color=0B1120&title_color=5EEAD4&text_color=E2E8F0" alt="Most used languages"/>
 </p>
 <p align="center">
-  <img width="76%" src="https://streak-stats.demolab.com/?user=uiaryanyadav1109-dev&hide_border=true&background=0D0B10&ring=9B5DE5&fire=CBA6F7&currStreakLabel=CBA6F7&currStreakNum=F8F7FA&sideLabels=E7E1EC&sideNums=F8F7FA&dates=9B92A3" alt="Contribution streak"/>
+  <img width="76%" src="https://streak-stats.demolab.com/?user=uiaryanyadav1109-dev&hide_border=true&background=0B1120&ring=14B8A6&fire=5EEAD4&currStreakLabel=5EEAD4&currStreakNum=F8FAFC&sideLabels=E2E8F0&sideNums=F8FAFC&dates=94A3B8" alt="Contribution streak"/>
 </p>
 
 ---
@@ -334,7 +334,7 @@ Learning tracks are not presented as completed certifications.
 ## 11. Contribution Activity
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=uiaryanyadav1109-dev&bg_color=0D0B10&color=E7E1EC&line=9B5DE5&point=CBA6F7&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=uiaryanyadav1109-dev&bg_color=0B1120&color=E2E8F0&line=14B8A6&point=5EEAD4&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
 </p>
 
 ---
@@ -384,10 +384,10 @@ interested_in:
 ## 14. Connect
 
 <p align="center">
-  <a href="https://codebyaryan.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-76518F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/aryan-yadav-dev01/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-593477?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/uiaryanyadav1109-dev"><img src="https://img.shields.io/badge/GITHUB-VIEW%20MY%20WORK-242127?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="mailto:uiaryanyadav1109@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-593477?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://codebyaryan.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/aryan-yadav-dev01/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/uiaryanyadav1109-dev"><img src="https://img.shields.io/badge/GITHUB-VIEW%20MY%20WORK-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="mailto:uiaryanyadav1109@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 <p align="center">
   Open to conversations and collaborations around AI/ML, Generative AI, full-stack engineering, infrastructure, developer tools and hackathons.
@@ -400,5 +400,5 @@ interested_in:
   <sub>Building useful things, one iteration at a time.</sub>
 </p>
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=135&color=0:9B5DE5,52:54266F,100:111014" alt="Violet gradient footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=135&color=0:14B8A6,52:0F4C5C,100:0B1120" alt="Teal gradient footer"/>
 </p>
