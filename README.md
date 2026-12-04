@@ -145,7 +145,7 @@ A web application with a Chrome extension companion, built around focused work s
 | **Capabilities** | Focus sessions, tasks, achievements, preferences, data persistence |
 | **Experience** | Installable, offline-oriented web app with extension access |
 | **Status** | Live; improving usability, reliability and data handling |
-| **Live App** | [Find via my portfolio](https://codebyaryan.vercel.app/) |
+| **Live App** | [](https://focusflow-focusly.vercel.app/) |
 
 **Engineering Focus**
 
