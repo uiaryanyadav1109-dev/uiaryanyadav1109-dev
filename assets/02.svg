@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="56" viewBox="0 0 850 56">
+<style>
+.t{animation:in .9s ease-out both} .l{animation:run 3.5s ease-in-out infinite}
+@keyframes in{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:translateX(0)}}
+@keyframes run{from{transform:translateX(-160px)}to{transform:translateX(850px)}}
+@media (prefers-reduced-motion:reduce){.t,.l{animation:none}}
+</style>
+<clipPath id="c"><rect width="850" height="56" rx="10"/></clipPath>
+<g clip-path="url(#c)"><rect width="850" height="56" fill="#0B1120"/>
+<g class="t"><text x="22" y="35" font-family="Consolas,monospace" font-size="21" font-weight="700" fill="#5EEAD4">02</text>
+<text x="66" y="35" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#F8FAFC">Tech Stack</text></g>
+<rect y="52" width="850" height="4" fill="#0F4C5C"/><rect class="l" y="52" width="160" height="4" fill="#14B8A6"/></g></svg>
