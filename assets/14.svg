@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="64" viewBox="0 0 850 64">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#A3E635" stop-opacity="0"/><stop offset=".5" stop-color="#A3E635"/><stop offset="1" stop-color="#A3E635" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="850" height="64" rx="12"/></clipPath></defs>
+<style>
+.t{animation:in .8s ease-out both} .s{animation:scan 3.2s linear infinite} .k{animation:blink 1s steps(1) infinite} .n{animation:pop .6s ease-out both}
+@keyframes in{from{opacity:0;transform:translateX(-20px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0}to{opacity:1}}
+@keyframes scan{from{transform:translateX(-260px)}to{transform:translateX(850px)}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.t,.s,.k,.n{animation:none}}
+</style>
+<g clip-path="url(#c)"><rect width="850" height="64" fill="#0B0F0A"/>
+<rect x=".5" y=".5" width="849" height="63" rx="12" fill="none" stroke="#4D7C0F" stroke-opacity=".6"/>
+<rect width="64" height="64" fill="#A3E635"/>
+<text class="n" x="32" y="40" text-anchor="middle" font-family="Consolas,monospace" font-size="24" font-weight="800" fill="#0B0F0A">14</text>
+<g class="t"><text x="86" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#ECFCCB">Resume</text></g>
+<rect class="k" x="161" y="24" width="11" height="22" fill="#A3E635"/>
+<text x="828" y="38" text-anchor="end" font-family="Consolas,monospace" font-size="13" fill="#65A30D">// section_14</text>
+<rect y="60" width="850" height="4" fill="#1A2E05"/><rect class="s" y="60" width="260" height="4" fill="url(#g)"/></g></svg>
