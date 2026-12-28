@@ -105,7 +105,7 @@ I approach development as more than writing code. I care about understanding the
 <tr><td><strong>Languages</strong></td><td><img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts&theme=dark" alt="Programming languages" /></td></tr>
 <tr><td><strong>Frontend and UI</strong></td><td><img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite&theme=dark" alt="Frontend technologies" /></td></tr>
 <tr><td><strong>Backend and Databases</strong></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,firebase,mysql,postgres,mongodb&theme=dark" alt="Backend and database technologies" /></td></tr>
-<tr><td><strong>Developer Tools</strong></td><td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark" alt="Developer tools" /></td></tr>
+<tr><td><strong>Developer Tools</strong></td><td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,aws&theme=dark" alt="Developer tools: Git, GitHub, VS Code, Postman, Vercel, AWS" /></td></tr>
 <tr><td><strong>AI, Data and Computing</strong></td><td><img src="https://img.shields.io/badge/GENERATIVE_AI-LLMs_%26_RAG-4D7C0F?style=flat-square&logo=googlegemini&logoColor=white" alt="Generative AI" /> <img src="https://img.shields.io/badge/DATA_PROCESSING-PANDAS_%26_NUMPY-65A30D?style=flat-square&logo=pandas&logoColor=white" alt="Pandas and NumPy" /> <img src="https://img.shields.io/badge/MACHINE_LEARNING-FOUNDATIONS-4D7C0F?style=flat-square&logo=scikitlearn&logoColor=white" alt="Machine learning" /></td></tr>
 </table>
 
@@ -116,7 +116,7 @@ I approach development as more than writing code. I care about understanding the
 | Domain | Level | Details |
 | :--- | :--- | :--- |
 | Generative AI and RAG | Learning | LLM workflows and retrieval-augmented generation |
-| AI Application Engineering | Project-based | Gemini integration in MedicalAI |
+| AI Application Engineering | Project-based | Gemini integration in MedicalAI; AI-assisted workflows in CivicTrack India |
 | Machine Learning Foundations | Learning | Machine learning and data processing fundamentals |
 | Full-Stack Development | Project-based | React, Next.js, Node.js, Express and REST APIs |
 | Backend and Data Pipelines | Project-based | FastAPI, Pydantic, Pandas, NumPy and PostgreSQL |
@@ -131,11 +131,12 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 
 | Project | Description | Technologies | Status | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **CampusFixIt** | Campus maintenance reporting, ticket tracking and role-based dashboards | Next.js, TypeScript, Tailwind CSS, shadcn/ui, Recharts | Authentication complete. Navigation, settings, notifications and UX improvements are next. QR-based reporting and a campus issue map are planned | Repository link to be added |
+| **CampusFixIt** | Campus maintenance reporting, ticket tracking and role-based dashboards | Next.js, TypeScript, Tailwind CSS, shadcn/ui, Recharts | Authentication complete. Navigation, settings, notifications and UX improvements are next. QR-based reporting and a campus issue map are planned | [Repository](https://github.com/uiaryanyadav1109-dev/CampusFixIt) |
 | **FocusFlow** | Productivity workspace with focus sessions, tasks, achievements, preferences and persistent data. Supports an installable web experience and Chrome extension | React, JavaScript, Browser Extension APIs | Live; improving usability, reliability and data handling | [Live](https://focusflow-focusly.vercel.app/) · [Repository](https://github.com/uiaryanyadav1109-dev/FocusFlow) |
-| **GreenOps** | Infrastructure telemetry collection for CPU, memory, disk and network metrics | Python, psutil, Pydantic, Pandas, NumPy, FastAPI, PostgreSQL | Active development | [Repository](https://github.com/uiaryanyadav1109-dev/GreenOps) |
-| **MedicalAI** | Multilingual patient interaction, read-aloud, portals, QR identity and SOS workflows. A demonstration only; it does not provide clinical diagnosis | React, Vite, Node.js, Express, Firebase, Google Gemini | Live demo | [Live](https://medicalai-1.onrender.com/) · [Repository](https://github.com/uiaryanyadav1109-dev/MedicalAI) |
-| **NLAMS** | Document extraction, valuation support, grievance triage, cadastral geometry verification and reports | Not listed | Project | [Live](https://niladri21.github.io/NLAMS-1/) · [Repository](https://github.com/uiaryanyadav1109-dev/nlams) |
+| **CivicTrack India** | India-focused civic issue reporting and resolution platform with role-based workflows for citizens and issue-solving authorities. Includes AI-assisted workflows with contextual memory integration, issue management and report generation | Firebase; see repository for the full stack | Live | [Live](https://civictrack-ap4j.onrender.com/) · [Repository](https://github.com/uiaryanyadav1109-dev/CivicTrack) |
+| **GreenOps** | Python-based infrastructure telemetry and monitoring for CPU, memory, disk and network metrics. Phase 1 has 152 passing tests | Python, psutil, Pydantic, Pandas, NumPy, FastAPI, PostgreSQL | Active development | [Repository](https://github.com/uiaryanyadav1109-dev/GreenOps) |
+| **MedicalAI** | AI-assisted healthcare interaction and patient workflows: multilingual patient interaction, read-aloud, portals, QR identity and SOS workflows. A demonstration only; it does not provide clinical diagnosis | React, Vite, Node.js, Express, Firebase, Google Gemini | Live demo | [Live](https://medicalai-1.onrender.com/) · [Repository](https://github.com/uiaryanyadav1109-dev/MedicalAI) |
+| **NLAMS** | Land acquisition and management system: document extraction, valuation support, grievance triage, cadastral geometry verification and reports | See repository | Project | [Live](https://niladri21.github.io/NLAMS-1/) · [Repository](https://github.com/uiaryanyadav1109-dev/nlams) |
 
 <p align="center"><a href="https://github.com/uiaryanyadav1109-dev?tab=repositories"><strong>Explore all repositories →</strong></a></p>
 
@@ -156,12 +157,20 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 | :--- | :--- |
 | Smart India Hackathon 2026 | Team shortlisted 11th among 110+ teams; evaluation score: 92/100 |
 | AKI HACKS × HACKTOBERFEST '26 | Participation recognition |
+| InnovoCon | Organizer appreciation |
 | HackInverse 1.0 | Collaborative hackathon project at JIS University |
 | HackNex 2.0 | 36-hour hackathon |
 | Elite Coders Winter of Code 2027 (ECWoC) | Open-source contributor |
+| HackerRank Orchestrate, December Edition | 24-hour event, 12 December 2026 |
 | Webwiz — NIT Rourkela Tech Club | 36-hour online hackathon, 31 October–1 November 2026 |
 | JISTECH 2026 and Crazy Builds | Frontend/backend engineering and hardware prototyping |
 | HEXAFALLS 2.0 and SFIC East 2026 | Hackathon and innovation challenge participation |
+
+### Open Source and Contributions
+
+| Program | Role |
+| :--- | :--- |
+| Elite Coders Winter of Code 2027 (ECWoC) | Participating as a contributor, collaborating on open-source software projects. |
 
 <p align="center">
   <img src="./assets/07.svg" width="100%" alt="Section 07: Certifications" />
@@ -173,6 +182,14 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 | RAG Masters — EurON | Retrieval-augmented generation |
 | Generative AI: Basic to Advanced | Generative AI |
 | Foundation Course on AI Readiness | AI readiness |
+| Google Prompting Essentials Specialization | Prompting and generative AI use |
+| Google TPU Learning | AI hardware and computing |
+| AWS Data Analytics | Cloud data analytics |
+| Foundations of AI | AI fundamentals |
+| Python (Basic) | Programming |
+| Campus to Higher Studies and Campus to Corporate | Career development |
+
+<sub>Completed certifications and learning tracks are listed together. Learning tracks are not completed credentials unless stated.</sub>
 
 <p align="center">
   <img src="./assets/08.svg" width="100%" alt="Section 08: Coding Profiles" />
@@ -257,7 +274,7 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 
 | Building | Learning | Interested In |
 | :--- | :--- | :--- |
-| CampusFixIt: navigation, notifications, UX<br />FocusFlow: workflows and data persistence<br />GreenOps: telemetry normalization and pipelines | Generative AI, LLM workflows and RAG<br />Machine learning and data processing<br />Full-stack architecture and REST APIs<br />Cybersecurity fundamentals<br />Hardware and IoT prototyping | AI-powered applications<br />Developer tools and software products<br />Infrastructure monitoring and automation<br />Open-source collaboration |
+| CampusFixIt: navigation, notifications, UX<br />FocusFlow: workflows and data persistence<br />GreenOps: telemetry normalization and pipelines<br />Open-source contributions (ECWoC 2027) | Generative AI, LLM workflows and RAG<br />Machine learning and data processing<br />Full-stack architecture and REST APIs<br />Cybersecurity fundamentals<br />Hardware and IoT prototyping | AI-powered applications<br />Developer tools and software products<br />Infrastructure monitoring and automation<br />Open-source collaboration |
 
 <p align="center">
   <img src="./assets/14.svg" width="100%" alt="Section 14: Resume" />
@@ -341,4 +358,3 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
     alt="Lime gradient footer"
   />
 </p>
-
