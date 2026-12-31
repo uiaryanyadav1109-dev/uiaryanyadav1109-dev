@@ -223,11 +223,8 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 </p>
 
 <p align="center">
-  <img
-    width="76%"
-    src="https://streak-stats.demolab.com/?user=uiaryanyadav1109-dev&hide_border=true&background=0B1530&ring=7DD3FC&fire=BAE6FD&currStreakLabel=BAE6FD&currStreakNum=F1F5F9&sideLabels=E2E8F0&sideNums=F1F5F9&dates=94A3B8"
-    alt="Contribution streak"
-  />
+  <img src="./assets/github-stats.svg" width="49%" alt="GitHub statistics: public repositories, stars, commits, pull requests, issues and followers" />
+  <img src="./assets/streak.svg" width="49%" alt="GitHub contribution streak and total public contributions in the last year" />
 </p>
 
 <p align="center">
@@ -235,13 +232,10 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=uiaryanyadav1109-dev&layout=compact&langs_count=8&hide_border=true&bg_color=0B1530&title_color=BAE6FD&text_color=E2E8F0"
-    alt="Most used programming languages on GitHub"
-  />
+  <img src="./assets/top-langs.svg" width="60%" alt="Most used programming languages across public repositories" />
 </p>
 
-<p align="center"><sub>This card shows language distribution across detectable repository code. It does not measure coding time or skill level.</sub></p>
+<p align="center"><sub>Language share by code size across public, non-fork repositories. It does not measure coding time or skill level.</sub></p>
 
 <p align="center">
   <img src="./assets/11.svg" width="100%" alt="Section 11: GitHub Trophies" />
