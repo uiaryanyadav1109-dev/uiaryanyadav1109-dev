@@ -223,28 +223,12 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 </p>
 
 <p align="center">
-  <img
-    width="76%"
-    src="https://streak-stats.demolab.com/?user=uiaryanyadav1109-dev&hide_border=true&background=0B1530&ring=7DD3FC&fire=BAE6FD&currStreakLabel=BAE6FD&currStreakNum=F1F5F9&sideLabels=E2E8F0&sideNums=F1F5F9&dates=94A3B8"
-    alt="Contribution streak"
-  />
+  <img src="./assets/github-stats.svg" width="49%" alt="GitHub statistics: public repositories, stars, commits, pull requests, issues and followers" />
+  <img src="./assets/streak.svg" width="49%" alt="GitHub contribution streak and total public contributions in the last year" />
 </p>
 
 <p align="center">
-  <img src="./assets/10.svg" width="100%" alt="Section 10: Most Used Languages" />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=uiaryanyadav1109-dev&layout=compact&langs_count=8&hide_border=true&bg_color=0B1530&title_color=BAE6FD&text_color=E2E8F0"
-    alt="Most used programming languages on GitHub"
-  />
-</p>
-
-<p align="center"><sub>This card shows language distribution across detectable repository code. It does not measure coding time or skill level.</sub></p>
-
-<p align="center">
-  <img src="./assets/11.svg" width="100%" alt="Section 11: GitHub Trophies" />
+  <img src="./assets/10.svg" width="100%" alt="Section 10: GitHub Trophies" />
 </p>
 
 <p align="center">
@@ -255,7 +239,7 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 </p>
 
 <p align="center">
-  <img src="./assets/12.svg" width="100%" alt="Section 12: Contribution Snake" />
+  <img src="./assets/11.svg" width="100%" alt="Section 11: Contribution Snake" />
 </p>
 
 <p align="center">
@@ -277,7 +261,7 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 </p>
 
 <p align="center">
-  <img src="./assets/13.svg" width="100%" alt="Section 13: Current Focus" />
+  <img src="./assets/12.svg" width="100%" alt="Section 12: Current Focus" />
 </p>
 
 | Building | Learning | Interested In |
@@ -285,7 +269,7 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 | CampusFixIt: navigation, notifications, UX<br />FocusFlow: workflows and data persistence<br />GreenOps: telemetry normalization and pipelines<br />Open-source contributions (ECWoC 2027, SWOC) | Generative AI, LLM workflows and RAG<br />Machine learning and data processing<br />Full-stack architecture and REST APIs<br />Cybersecurity fundamentals<br />Hardware and IoT prototyping | AI-powered applications<br />Developer tools and software products<br />Infrastructure monitoring and automation<br />Open-source collaboration |
 
 <p align="center">
-  <img src="./assets/14.svg" width="100%" alt="Section 14: Resume" />
+  <img src="./assets/13.svg" width="100%" alt="Section 13: Resume" />
 </p>
 
 <p align="center">
@@ -320,7 +304,7 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 </details>
 
 <p align="center">
-  <img src="./assets/15.svg" width="100%" alt="Section 15: Connect" />
+  <img src="./assets/14.svg" width="100%" alt="Section 14: Connect" />
 </p>
 
 <p align="center">
