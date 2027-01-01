@@ -219,16 +219,7 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 </p>
 
 <p align="center">
-  <img src="./assets/09.svg" width="100%" alt="Section 09: GitHub Analytics" />
-</p>
-
-<p align="center">
-  <img src="./assets/github-stats.svg" width="49%" alt="GitHub statistics: public repositories, stars, commits, pull requests, issues and followers" />
-  <img src="./assets/streak.svg" width="49%" alt="GitHub contribution streak and total public contributions in the last year" />
-</p>
-
-<p align="center">
-  <img src="./assets/10.svg" width="100%" alt="Section 10: GitHub Trophies" />
+  <img src="./assets/09.svg" width="100%" alt="Section 09: GitHub Trophies" />
 </p>
 
 <p align="center">
@@ -239,7 +230,7 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 </p>
 
 <p align="center">
-  <img src="./assets/11.svg" width="100%" alt="Section 11: Contribution Snake" />
+  <img src="./assets/10.svg" width="100%" alt="Section 10: Contribution Snake" />
 </p>
 
 <p align="center">
@@ -261,7 +252,7 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 </p>
 
 <p align="center">
-  <img src="./assets/12.svg" width="100%" alt="Section 12: Current Focus" />
+  <img src="./assets/11.svg" width="100%" alt="Section 11: Current Focus" />
 </p>
 
 | Building | Learning | Interested In |
@@ -269,7 +260,7 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 | CampusFixIt: navigation, notifications, UX<br />FocusFlow: workflows and data persistence<br />GreenOps: telemetry normalization and pipelines<br />Open-source contributions (ECWoC 2027, SWOC) | Generative AI, LLM workflows and RAG<br />Machine learning and data processing<br />Full-stack architecture and REST APIs<br />Cybersecurity fundamentals<br />Hardware and IoT prototyping | AI-powered applications<br />Developer tools and software products<br />Infrastructure monitoring and automation<br />Open-source collaboration |
 
 <p align="center">
-  <img src="./assets/13.svg" width="100%" alt="Section 13: Resume" />
+  <img src="./assets/12.svg" width="100%" alt="Section 12: Resume" />
 </p>
 
 <p align="center">
@@ -304,7 +295,7 @@ Descriptions reflect current scope. Unfinished work is marked as in development 
 </details>
 
 <p align="center">
-  <img src="./assets/14.svg" width="100%" alt="Section 14: Connect" />
+  <img src="./assets/13.svg" width="100%" alt="Section 13: Connect" />
 </p>
 
 <p align="center">
